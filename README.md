@@ -145,19 +145,16 @@ Contributed to the internal quality audit platform for Politeknik Negeri Lampung
 </td>
 <td width="50%" valign="top">
 
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### 📱 LearningTech — Mobile Learning App
+### 📱 LearningTech
+**Mobile Learning App**
 
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 Independently built a native Android app with Firebase Firestore/Storage, video streaming, and article modules — submitted to the Campus Innovation Challenge (CIC).
 
-</div>
+</td>
+</tr>
+</table>
 
 <br/>
 
