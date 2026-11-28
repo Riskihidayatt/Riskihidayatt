@@ -132,6 +132,21 @@ Built CRUD functionality for core master-data modules (student, lecturer, class,
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📋 E-Mutu
+**Integrated Quality Management System (AMI/IQMS)**
+
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Inertia.js](https://img.shields.io/badge/-Inertia.js-9553E9?style=flat-square) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+Contributed to the internal quality audit platform for Politeknik Negeri Lampung (formerly Simutupol), supporting 8+ roles and domain logic for LKPS, IKU, and RTM/RTL. Authentication uses OAuth 2.0. Live in production at mutu.polinela.ac.id on cPanel hosting.
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <div align="center">
